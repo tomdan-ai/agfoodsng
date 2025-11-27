@@ -1,0 +1,853 @@
+{
+  "address": "0xC900D20E7ec5Ee83179388591b01Af42714d511A",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "batchId",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "farmer",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "batchName",
+          "type": "string"
+        }
+      ],
+      "name": "BatchCreated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "batchId",
+          "type": "uint256"
+        }
+      ],
+      "name": "BatchDelivered",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "batchId",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "processor",
+          "type": "address"
+        }
+      ],
+      "name": "BatchProcessed",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "batchId",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "distributor",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "trackingId",
+          "type": "string"
+        }
+      ],
+      "name": "BatchShipped",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "enum SupplyChainTraceability.Role",
+          "name": "role",
+          "type": "uint8"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "name",
+          "type": "string"
+        }
+      ],
+      "name": "UserRegistered",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "batchCounter",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "batches",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "batchId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "farmer",
+          "type": "address"
+        },
+        {
+          "internalType": "string",
+          "name": "plantainType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "batchName",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "harvestTime",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "harvestSize",
+          "type": "uint256"
+        },
+        {
+          "internalType": "enum SupplyChainTraceability.BatchStatus",
+          "name": "status",
+          "type": "uint8"
+        },
+        {
+          "internalType": "address",
+          "name": "processor",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "distributor",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "processedTime",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "shippedTime",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "trackingId",
+          "type": "string"
+        },
+        {
+          "internalType": "bool",
+          "name": "exists",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_plantainType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_batchName",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_harvestSize",
+          "type": "uint256"
+        }
+      ],
+      "name": "createBatch",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_companyName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_storageType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_shipmentType",
+          "type": "string"
+        }
+      ],
+      "name": "createDistributorProfile",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_farmName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_farmType",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "_farmSize",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "_plantainVariety",
+          "type": "string"
+        }
+      ],
+      "name": "createFarmProfile",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_facilityName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_facilityType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "_flourType",
+          "type": "string"
+        }
+      ],
+      "name": "createProcessorProfile",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "distributorProfiles",
+      "outputs": [
+        {
+          "internalType": "string",
+          "name": "companyName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "storageType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "shipmentType",
+          "type": "string"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "farmProfiles",
+      "outputs": [
+        {
+          "internalType": "string",
+          "name": "farmName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "farmType",
+          "type": "string"
+        },
+        {
+          "internalType": "uint256",
+          "name": "farmSize",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "plantainVariety",
+          "type": "string"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getAllBatches",
+      "outputs": [
+        {
+          "internalType": "uint256[]",
+          "name": "",
+          "type": "uint256[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getAvailableBatchesForProcessing",
+      "outputs": [
+        {
+          "internalType": "uint256[]",
+          "name": "",
+          "type": "uint256[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_trackingId",
+          "type": "string"
+        }
+      ],
+      "name": "getBatchByTrackingId",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "batchId",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "farmer",
+              "type": "address"
+            },
+            {
+              "internalType": "string",
+              "name": "plantainType",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "batchName",
+              "type": "string"
+            },
+            {
+              "internalType": "uint256",
+              "name": "harvestTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "harvestSize",
+              "type": "uint256"
+            },
+            {
+              "internalType": "enum SupplyChainTraceability.BatchStatus",
+              "name": "status",
+              "type": "uint8"
+            },
+            {
+              "internalType": "address",
+              "name": "processor",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "distributor",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "processedTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "shippedTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "trackingId",
+              "type": "string"
+            },
+            {
+              "internalType": "bool",
+              "name": "exists",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct SupplyChainTraceability.Batch",
+          "name": "",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_farmer",
+          "type": "address"
+        }
+      ],
+      "name": "getBatchesByFarmer",
+      "outputs": [
+        {
+          "internalType": "uint256[]",
+          "name": "",
+          "type": "uint256[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_batchId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getFullTraceability",
+      "outputs": [
+        {
+          "components": [
+            {
+              "internalType": "uint256",
+              "name": "batchId",
+              "type": "uint256"
+            },
+            {
+              "internalType": "address",
+              "name": "farmer",
+              "type": "address"
+            },
+            {
+              "internalType": "string",
+              "name": "plantainType",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "batchName",
+              "type": "string"
+            },
+            {
+              "internalType": "uint256",
+              "name": "harvestTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "harvestSize",
+              "type": "uint256"
+            },
+            {
+              "internalType": "enum SupplyChainTraceability.BatchStatus",
+              "name": "status",
+              "type": "uint8"
+            },
+            {
+              "internalType": "address",
+              "name": "processor",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "distributor",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "processedTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "shippedTime",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "trackingId",
+              "type": "string"
+            },
+            {
+              "internalType": "bool",
+              "name": "exists",
+              "type": "bool"
+            }
+          ],
+          "internalType": "struct SupplyChainTraceability.Batch",
+          "name": "batch",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "farmName",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "farmType",
+              "type": "string"
+            },
+            {
+              "internalType": "uint256",
+              "name": "farmSize",
+              "type": "uint256"
+            },
+            {
+              "internalType": "string",
+              "name": "plantainVariety",
+              "type": "string"
+            }
+          ],
+          "internalType": "struct SupplyChainTraceability.FarmProfile",
+          "name": "farm",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "facilityName",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "facilityType",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "flourType",
+              "type": "string"
+            }
+          ],
+          "internalType": "struct SupplyChainTraceability.ProcessorProfile",
+          "name": "processor",
+          "type": "tuple"
+        },
+        {
+          "components": [
+            {
+              "internalType": "string",
+              "name": "companyName",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "storageType",
+              "type": "string"
+            },
+            {
+              "internalType": "string",
+              "name": "shipmentType",
+              "type": "string"
+            }
+          ],
+          "internalType": "struct SupplyChainTraceability.DistributorProfile",
+          "name": "distributor",
+          "type": "tuple"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "getProcessedBatchesForShipping",
+      "outputs": [
+        {
+          "internalType": "uint256[]",
+          "name": "",
+          "type": "uint256[]"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "_user",
+          "type": "address"
+        }
+      ],
+      "name": "getUserRole",
+      "outputs": [
+        {
+          "internalType": "enum SupplyChainTraceability.Role",
+          "name": "",
+          "type": "uint8"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_batchId",
+          "type": "uint256"
+        }
+      ],
+      "name": "markDelivered",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_batchId",
+          "type": "uint256"
+        }
+      ],
+      "name": "processBatch",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "processorProfiles",
+      "outputs": [
+        {
+          "internalType": "string",
+          "name": "facilityName",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "facilityType",
+          "type": "string"
+        },
+        {
+          "internalType": "string",
+          "name": "flourType",
+          "type": "string"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "enum SupplyChainTraceability.Role",
+          "name": "_role",
+          "type": "uint8"
+        },
+        {
+          "internalType": "string",
+          "name": "_name",
+          "type": "string"
+        }
+      ],
+      "name": "registerUser",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "registeredUsers",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_batchId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "string",
+          "name": "_trackingId",
+          "type": "string"
+        }
+      ],
+      "name": "shipBatch",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "",
+          "type": "string"
+        }
+      ],
+      "name": "trackingIdToBatch",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "name": "users",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "userAddress",
+          "type": "address"
+        },
+        {
+          "internalType": "enum SupplyChainTraceability.Role",
+          "name": "role",
+          "type": "uint8"
+        },
+        {
+          "internalType": "string",
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "internalType": "bool",
+          "name": "isRegistered",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/AGFoodsCore.sol": {
+      "lastModificationDate": 1763388505434,
+      "contentHash": "1095c29402575b9a665514ccf6d6ed6c",
+      "sourceName": "contracts/AGFoodsCore.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "AGFoodsCore"
+      ]
+    },
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/Consumer.sol": {
+      "lastModificationDate": 1763388505434,
+      "contentHash": "e07cb5d60b43d47fdca8610c23ca60e1",
+      "sourceName": "contracts/Consumer.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Consumer"
+      ]
+    },
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/Distributor.sol": {
+      "lastModificationDate": 1763388505435,
+      "contentHash": "34fe1457867ca45e3aac34ef5ca66355",
+      "sourceName": "contracts/Distributor.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Distributor"
+      ]
+    },
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/Farmer.sol": {
+      "lastModificationDate": 1763388505435,
+      "contentHash": "e9abbf198b4114b9ccbfd409664537ef",
+      "sourceName": "contracts/Farmer.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Farmer"
+      ]
+    },
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/Processor.sol": {
+      "lastModificationDate": 1763388505435,
+      "contentHash": "2358876022b350b918a16e0ccb3b9dac",
+      "sourceName": "contracts/Processor.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "Processor"
+      ]
+    },
+    "/home/kingtom/Desktop/AGFoods/smart-contracts/contracts/SupplyChainTraceability.sol": {
+      "lastModificationDate": 1763566917581,
+      "contentHash": "09e8bff5ae3e8b187741c0fb919e70fd",
+      "sourceName": "contracts/SupplyChainTraceability.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "SupplyChainTraceability"
+      ]
+    }
+  }
+}

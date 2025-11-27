@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "Consumer",
+  "sourceName": "contracts/Consumer.sol",
+  "abi": [],
+  "bytecode": "0x6080604052348015600f57600080fd5b50603f80601d6000396000f3fe6080604052600080fdfea2646970667358221220c8f14632a26f656ebbe6f661836cc7d3b0ec57c770a97114e983c38b881a09d064736f6c63430008130033",
+  "deployedBytecode": "0x6080604052600080fdfea2646970667358221220c8f14632a26f656ebbe6f661836cc7d3b0ec57c770a97114e983c38b881a09d064736f6c63430008130033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}
